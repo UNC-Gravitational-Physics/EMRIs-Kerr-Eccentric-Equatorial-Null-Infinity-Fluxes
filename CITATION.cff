@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use these data, please cite the paper given under preferred-citation."
 type: dataset
-title: "High-order PN expansions for the energy and angular momentum radiated to infinity by eccentric, equatorial-orbit EMRIs in Kerr"
+title: "Data for: Post-Newtonian expansion of the energy and angular momentum flux radiated to infinity: Eccentric-equatorial orbits about a Kerr black hole"
 authors:
   - family-names: Castillo
     given-names: Jezreel C.
