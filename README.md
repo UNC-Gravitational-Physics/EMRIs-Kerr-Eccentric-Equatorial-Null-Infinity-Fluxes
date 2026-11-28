@@ -4,7 +4,7 @@ High-order PN expansions for the energy and angular momentum radiated to infinit
 
 This repository contains the post-Newtonian expansions of the orbit-averaged energy and angular momentum fluxes radiated to infinity by a small body on an eccentric, equatorial orbit about a Kerr black hole, through 10PN relative order. It supplements the paper
 
-> J. C. Castillo, C. Munna, Z. Nasipak, J. D. Brown, and C. R. Evans, *Post-Newtonian expansion of the energy and angular momentum flux radiated to infinity: Equatorial-eccentric orbits about a Kerr black hole* (2026), [arXiv:2611.30437](https://arxiv.org/abs/2611.30437).
+> J. C. Castillo, C. Munna, Z. Nasipak, J. D. Brown, and C. R. Evans, *Post-Newtonian expansion of the energy and angular momentum flux radiated to infinity: Eccentric-equatorial orbits about a Kerr black hole* (2026), [arXiv:2611.30437](https://arxiv.org/abs/2611.30437).
 
 ## The expansions
 - The fluxes are written as

@@ -4,15 +4,15 @@ type: dataset
 title: "High-order PN expansions for the energy and angular momentum radiated to infinity by eccentric, equatorial-orbit EMRIs in Kerr"
 authors:
   - family-names: Castillo
-    given-names: J. C.
+    given-names: Jezreel C.
   - family-names: Munna
-    given-names: C.
+    given-names: Christopher
   - family-names: Nasipak
-    given-names: Z.
+    given-names: Zachary
   - family-names: Brown
-    given-names: J. D.
+    given-names: J. David
   - family-names: Evans
-    given-names: C. R.
+    given-names: Charles R.
 repository-code: "https://github.com/UNC-Gravitational-Physics/EMRIs-Kerr-Eccentric-Equatorial-Null-Infinity-Fluxes"
 license: CC-BY-4.0
 keywords:
@@ -23,19 +23,20 @@ keywords:
   - self-force
 preferred-citation:
   type: article
-  title: "Post-Newtonian expansion of the energy and angular momentum flux radiated to infinity: Equatorial-eccentric orbits about a Kerr black hole"
+  title: "Post-Newtonian expansion of the energy and angular momentum flux radiated to infinity: Eccentric-equatorial orbits about a Kerr black hole"
   authors:
     - family-names: Castillo
-      given-names: J. C.
+      given-names: Jezreel C.
     - family-names: Munna
-      given-names: C.
+      given-names: Christopher
     - family-names: Nasipak
-      given-names: Z.
+      given-names: Zachary
     - family-names: Brown
-      given-names: J. D.
+      given-names: J. David
     - family-names: Evans
-      given-names: C. R.
+      given-names: Charles R.
   year: 2026
+  doi: "10.48550/arXiv.2611.30437"
   identifiers:
     - type: other
       value: "arXiv:2611.30437"
