@@ -13,7 +13,7 @@ authors:
     given-names: J. D.
   - family-names: Evans
     given-names: C. R.
-repository-code: "https://github.com/UNC-Gravitational-Physics/EMRIs-Kerr-Eccentric-Equatorial-Infinity-Fluxes"
+repository-code: "https://github.com/UNC-Gravitational-Physics/EMRIs-Kerr-Eccentric-Equatorial-Null-Infinity-Fluxes"
 license: CC-BY-4.0
 keywords:
   - post-Newtonian
@@ -36,3 +36,8 @@ preferred-citation:
     - family-names: Evans
       given-names: C. R.
   year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2611.30437"
+      description: "arXiv preprint"
+  url: "https://arxiv.org/abs/2611.30437"
